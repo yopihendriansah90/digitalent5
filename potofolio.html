@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>DigiTalent - Client &amp; Portfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-family: 'Material Symbols Outlined';
+            font-weight: normal;
+            font-style: normal;
+            font-size: 24px;
+            line-height: 1;
+            letter-spacing: normal;
+            text-transform: none;
+            display: inline-block;
+            white-space: nowrap;
+            word-wrap: normal;
+            direction: ltr;
+            -webkit-font-feature-settings: 'liga';
+            -webkit-font-smoothing: antialiased;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary-fixed": "#cae6ff",
+                        "surface-tint": "#006493",
+                        "surface-dim": "#dadadc",
+                        "on-secondary-fixed": "#2a1800",
+                        "outline": "#6f7881",
+                        "on-background": "#1a1c1e",
+                        "tertiary-container": "#d47c10",
+                        "background": "#f9f9fc",
+                        "on-tertiary-fixed-variant": "#6b3b00",
+                        "on-surface": "#1a1c1e",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-fixed-dim": "#ffb875",
+                        "inverse-surface": "#2f3133",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-low": "#f3f3f6",
+                        "surface-container": "#eeeef0",
+                        "secondary": "#835400",
+                        "primary": "#006493",
+                        "on-primary-fixed": "#001e30",
+                        "secondary-container": "#feb23f",
+                        "error-container": "#ffdad6",
+                        "surface-container-highest": "#e2e2e5",
+                        "tertiary": "#8d4f00",
+                        "surface-bright": "#f9f9fc",
+                        "on-error": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "surface-variant": "#e2e2e5",
+                        "on-tertiary-container": "#422200",
+                        "primary-fixed-dim": "#8dcdff",
+                        "surface-container-high": "#e8e8ea",
+                        "on-error-container": "#93000a",
+                        "primary-container": "#009adf",
+                        "secondary-fixed": "#ffddb5",
+                        "outline-variant": "#bec8d2",
+                        "on-secondary-fixed-variant": "#643f00",
+                        "on-secondary-container": "#6e4600",
+                        "on-primary": "#ffffff",
+                        "on-surface-variant": "#3f4850",
+                        "surface": "#f9f9fc",
+                        "tertiary-fixed": "#ffdcc0",
+                        "inverse-on-surface": "#f0f0f3",
+                        "on-primary-container": "#002d46",
+                        "secondary-fixed-dim": "#ffb957",
+                        "error": "#ba1a1a",
+                        "on-tertiary-fixed": "#2d1600",
+                        "inverse-primary": "#8dcdff",
+                        "on-primary-fixed-variant": "#004b70"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "xl": "48px",
+                        "lg": "24px",
+                        "xxl": "80px",
+                        "md": "16px",
+                        "gutter": "24px",
+                        "sm": "8px",
+                        "unit": "8px",
+                        "container-max": "1280px",
+                        "xs": "4px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Inter"],
+                        "caption": ["Inter"],
+                        "h2": ["Inter"],
+                        "h1": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "h3": ["Inter"],
+                        "label-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", { "lineHeight": "1.5", "letterSpacing": "0", "fontWeight": "400" }],
+                        "caption": ["12px", { "lineHeight": "1.2", "letterSpacing": "0", "fontWeight": "400" }],
+                        "h2": ["36px", { "lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "h1": ["48px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400" }],
+                        "h3": ["24px", { "lineHeight": "1.3", "letterSpacing": "0", "fontWeight": "600" }],
+                        "label-md": ["14px", { "lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "500" }]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-background text-on-background min-h-screen flex flex-col font-body-md text-body-md">
+<!-- TopNavBar JSON Component -->
+<header class="bg-white/95 backdrop-blur-md sticky top-0 z-50 border-b border-surface-variant shadow-sm">
+<div class="flex justify-between items-center max-w-7xl mx-auto px-6 h-20">
+<a class="text-xl font-black tracking-tighter text-sky-600" href="index.html">DigiTalent</a>
+<nav class="hidden md:flex items-center gap-2 font-['Inter'] text-sm font-semibold tracking-tight">
+<a class="text-slate-600 hover:text-sky-600 transition-colors hover:bg-slate-50 px-3 py-2 rounded-md" href="index.html">Home</a>
+<a class="text-slate-600 hover:text-sky-600 transition-colors hover:bg-slate-50 px-3 py-2 rounded-md" href="about.html">About Us</a>
+<a class="text-slate-600 hover:text-sky-600 transition-colors hover:bg-slate-50 px-3 py-2 rounded-md" href="services.html">Services</a>
+<a class="text-slate-600 hover:text-sky-600 transition-colors hover:bg-slate-50 px-3 py-2 rounded-md" href="visimisi.html">Vision &amp; Mission</a>
+<a class="text-sky-600 border-b-2 border-sky-600 px-3 py-2" href="potofolio.html">Portfolio</a>
+<a class="text-slate-600 hover:text-sky-600 transition-colors hover:bg-slate-50 px-3 py-2 rounded-md" href="training.html">Training</a>
+<a class="text-slate-600 hover:text-sky-600 transition-colors hover:bg-slate-50 px-3 py-2 rounded-md" href="contact.html">Contact</a>
+</nav>
+<a class="hidden md:inline-flex items-center justify-center bg-primary-container text-on-primary px-5 py-2.5 rounded-lg font-label-md text-label-md hover:bg-primary hover:text-white transition-colors active:scale-95" href="contact.html">Get Started</a>
+<button aria-label="Open navigation" class="md:hidden text-slate-600 p-2" type="button">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</header>
+<main class="flex-grow">
+<!-- Page Header -->
+<section class="w-full bg-surface-container-lowest border-b border-surface-variant pt-xxl pb-xl px-gutter">
+<div class="max-w-[1280px] mx-auto text-center">
+<h1 class="font-h1 text-h1 text-primary mb-md">Our Impact &amp; Ecosystem</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
+                    Partnering with industry leaders to elevate IT capabilities. Explore the enterprises that trust our training and the real-world documentation of our expert-led sessions.
+                </p>
+</div>
+</section>
+<!-- Section 1: Our Clients Grid -->
+<section class="max-w-[1280px] mx-auto px-gutter py-xxl">
+<div class="flex flex-col items-center mb-xl">
+<h2 class="font-h2 text-h2 text-on-background mb-sm">Trusted by Industry Leaders</h2>
+<div class="w-16 h-1 bg-tertiary-container rounded-full"></div>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-md">
+<!-- Client Logos generated via prompt -->
+<div class="bg-surface-container-lowest border border-surface-variant rounded-xl p-lg flex items-center justify-center aspect-video hover:shadow-[0_4px_6px_-1px_rgba(0,0,0,0.05)] transition-shadow duration-300">
+<img alt="Client Logo 1" class="max-w-full max-h-full opacity-70 hover:opacity-100 transition-opacity" data-alt="A clean, minimalist corporate logo for a technology enterprise, featuring sharp geometric lines in primary blue (#006493) set against a pristine white background. The design implies structured innovation and network connectivity. The lighting is perfectly even, supporting a clear-view aesthetic free from clutter. High contrast and professional modernism define the visual style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAs2aSowqnPTKYqDUDRvfiygJRS2Luv6nBtRtTiVaI4S9K7sA0U6s1SG1kzL0m9EA9WOpl1gRlBj2AKza7km03TZytitLMT4q_yFAz_rmw--YRhU5vvyaotmIgtpNBMgIYNUPEKsI8SsW5T1hJ308bCm8agevv1dk9yN-LTqhZaPN8DXTvpiC6kSnqoCL_IifP4u_N9zxVfoKAGLHIvjhj8pUp2w7WMgQts1A56-lLhl_3-fK-Xv57LTyx7_IKojLqBxUPVQhkMBgn2"/>
+</div>
+<div class="bg-surface-container-lowest border border-surface-variant rounded-xl p-lg flex items-center justify-center aspect-video hover:shadow-[0_4px_6px_-1px_rgba(0,0,0,0.05)] transition-shadow duration-300">
+<img alt="Client Logo 2" class="max-w-full max-h-full opacity-70 hover:opacity-100 transition-opacity" data-alt="An abstract corporate logo resembling a data cloud or server stack, rendered in sleek monochromatic grays with a single vibrant orange (#f3a836) accent dot. The logo sits perfectly centered on a brilliant white canvas. The style is strictly corporate modernism, avoiding gradients in favor of sharp, scalable vectors. The mood is secure and forward-thinking." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCiKsQ-oaNY-Pma3ZSxk8swuZj7UI8rwb3KsucX836a1oiZ7qqSpaAwowDAgwQPgHGCBBP-SrO_PLG1NpzHIAHTUEqp8cRRaAmKL51PjR--DPS1mpqXvJPhwDwL1Dyb4e1qTHBoZrSRdzM0dINoSGjNshjctFV4H363kqRFcBnmEBsiTl5ftjm5dnOBsancRI1BHsUHdG8E52c3do3nCAG-LglAPuXFHYT_FKF4eQ1563sDB0d2jrX_tzwUMyj3OM_mQ7i5PLWbZM--"/>
+</div>
+<div class="bg-surface-container-lowest border border-surface-variant rounded-xl p-lg flex items-center justify-center aspect-video hover:shadow-[0_4px_6px_-1px_rgba(0,0,0,0.05)] transition-shadow duration-300">
+<img alt="Client Logo 3" class="max-w-full max-h-full opacity-70 hover:opacity-100 transition-opacity" data-alt="A sophisticated financial tech logo featuring interlocking rings in deep primary blue (#006493), isolated on a stark white background. The visual language speaks to precision, high-level IT infrastructure, and reliability. The lighting is high-key and flat to ensure maximum clarity and structural integrity. The design perfectly aligns with a professional, clear-view philosophy." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAylbmEVVQBbZOQRKaNd2blJcuSs3xI_CKqlpR2ZBGTkYUkrTGyIlekOazcC1jNocB2_cVB2g2Xfoe_p6c9aNjcZSWqbHoTj27C0Rj2Kw_fQbaBhkB2Mq_9LZQAtbzzUQ8ib2ns2XV58GvFDNSHAA-I6Nkf9Di1MYS6ZZAYpQlTG_I2xvY4kPtcpCABJKroOeN0SJUpWEq3EBWo2j2PJ1qoz2mSBPHRBNfkq7IFHhR2I0eUXL5MQdFZrtsX0C8Ag_UQ638oCGPikrmb"/>
+</div>
+<div class="bg-surface-container-lowest border border-surface-variant rounded-xl p-lg flex items-center justify-center aspect-video hover:shadow-[0_4px_6px_-1px_rgba(0,0,0,0.05)] transition-shadow duration-300">
+<img alt="Client Logo 4" class="max-w-full max-h-full opacity-70 hover:opacity-100 transition-opacity" data-alt="A bold, typography-based corporate mark utilizing heavy, geometric sans-serif letterforms in dark slate gray, accented with a primary container blue (#009adf) underline. Set against pure white, the logo exudes calm confidence and expert-grade quality. The composition relies on generous whitespace to emphasize the brand's strength and clarity in the tech sector." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD7m2DXtJSZWOApY13iTcH5B0SvxBVa3nDAZWG53SSb_9MsRDnxCH5-5IiMffyM3tMJhf1L_Lt_h35lkPdu5yikrXooYj8b6BZbR6ZYM3BWzqw4khJGKEknj1YfWFUaN91at_vjxFEk9Vxd7NAKBVx2EuXls7IifTlGTWe8EVoLapjLCmX_H1x1CkYuRAwYp_YJtXRxFcl5MdoxQwUNuzx5yNryXYV_sZZILAIFcIWXVUPtHuhqUbnl7tNazUuNAuf-R_QFe4tpRAfq"/>
+</div>
+<div class="bg-surface-container-lowest border border-surface-variant rounded-xl p-lg flex items-center justify-center aspect-video hover:shadow-[0_4px_6px_-1px_rgba(0,0,0,0.05)] transition-shadow duration-300">
+<img alt="Client Logo 5" class="max-w-full max-h-full opacity-70 hover:opacity-100 transition-opacity" data-alt="A minimalist emblem for a cybersecurity firm featuring a stylized, impenetrable shield design constructed from thin, precise grid lines. The primary color is a deep, trustworthy blue (#006493) on a white background. The aesthetic is highly technical, reflecting corporate modernism and structured innovation. The image relies purely on shape and contrast, with no unnecessary embellishments." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBrAccnepPzMDJ8nbp0Clu1fiwQw_qG-6UIVjtlNF0QkfTa9UmmfdedxYGTnTBsVbOW9mJbKNB_3hfKwK7jLZQe-6E4PmT-oNGtmm_dJs2rUM4r2X3tHL8kuJx8f1xd9CRcdta1z96hgwvb3s3JAdH9lpmD2qvzf76zJoPC4OfSkzvlx4x1K9Lm7ZYquEDaxy6M6TK2qSetMohumLYy9Lqn2QlfL4Ip8HzvkU7Qwf61BNEG3Et3wtA2yi_dSGpsViHby-__4XHWqpq5"/>
+</div>
+<div class="bg-surface-container-lowest border border-surface-variant rounded-xl p-lg flex items-center justify-center aspect-video hover:shadow-[0_4px_6px_-1px_rgba(0,0,0,0.05)] transition-shadow duration-300">
+<img alt="Client Logo 6" class="max-w-full max-h-full opacity-70 hover:opacity-100 transition-opacity" data-alt="A modern tech startup logo featuring an abstract upward-pointing arrow formed by intersecting translucent blue (#009adf) triangles. The design conveys energy, growth, and dynamic capabilities against a clean white backdrop. The style adheres strictly to a clear-view philosophy, utilizing precise geometric alignments and a cool, professional color palette." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCROhJi_FC9kRmEQgUiLmYEBM7eHpQie_3yxR0Z3GWkIlBkLTAeat2h1M5vnoqG0dz8OBgZhZ0nFCfGj6SvJJS9EysfG4aan2GCzggtWkc8wXSabG411WtQD8Nkqgj4dQsJao-vVZEjMSE5u7vVQhAAj_tH1B11BM7HXBwj7-MA0psgeSCbvc4UJ7T6by4xNl98PNLGE9ojpNmIGu4-JonLNHfHtRMF8VylwxMjHolV_SIWaAtGeBMjP9uBoo7d5F6lXjzxZ_Y8_4go"/>
+</div>
+<div class="bg-surface-container-lowest border border-surface-variant rounded-xl p-lg flex items-center justify-center aspect-video hover:shadow-[0_4px_6px_-1px_rgba(0,0,0,0.05)] transition-shadow duration-300">
+<img alt="Client Logo 7" class="max-w-full max-h-full opacity-70 hover:opacity-100 transition-opacity" data-alt="A clean corporate logo of a stylized globe composed of precise dot matrices in varying shades of primary blue, isolated on pure white. The aesthetic implies global IT reach and data processing capabilities. The design is calm, structured, and entirely focused on clarity and technological precision, avoiding any heavy shadows or 3D effects." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCSfrovwyncI2rJ3vH7bFbgMJJOn23itmlBMbrAJrhK5eTHInvabWnEnmQDh3RqMX-jGrypHRg-FuMt4eO0QdVb4SjU4Pw4xEdv5uDWvJIEeicKnOswiNZ0DRWEGv5TQ6R0-5OP9b0xiK85dZazo-hpoXyn4ayl_anOkQsPzutmcoDqyBg2kXQiQqekz1YJINm5TIlvdHvZ9_aWnVIiKXmvIta5vJUZTjOqPPJfZh16Yg1joUDIyz2D-PG6QfAeOwNuOv0Uwewy-H-p"/>
+</div>
+<div class="bg-surface-container-lowest border border-surface-variant rounded-xl p-lg flex items-center justify-center aspect-video hover:shadow-[0_4px_6px_-1px_rgba(0,0,0,0.05)] transition-shadow duration-300 hidden md:flex">
+<img alt="Client Logo 8" class="max-w-full max-h-full opacity-70 hover:opacity-100 transition-opacity" data-alt="A minimalist brandmark consisting of two parallel, dynamic slashes—one deep blue (#006493), one vibrant orange (#f3a836)—on a stark white canvas. The visual identity reflects a bridge between infrastructure and action. The composition is governed by strict mathematical proportions, embodying the essence of corporate modernism and high-end professional service." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBV3SxXRKjgjFepDgvHdF0Ohqc6CkcVOhv9hlYIO_vKAGceKKbTRRwtErNhwsuRMeUSy97ELOA7g9VPEZsFPnwhVqoBOVOguZSZeOPebr0XMStMByBPJ7NNiy5FZ5KSlGen0qyMTYSsy_OJHzj4W3VA7Uo55rYjkZr66wxzfLlrmxUlD_iPiiMW9U9o0SIBiMzr51oenZbrODacsfJXrCvZ2rIzwig21Ebdz0OP01NxYK7Yqjyz6tklWZykO2dxsyrd4mufVowX-zSn"/>
+</div>
+<div class="bg-surface-container-lowest border border-surface-variant rounded-xl p-lg flex items-center justify-center aspect-video hover:shadow-[0_4px_6px_-1px_rgba(0,0,0,0.05)] transition-shadow duration-300 hidden md:flex">
+<img alt="Client Logo 9" class="max-w-full max-h-full opacity-70 hover:opacity-100 transition-opacity" data-alt="An elegant, monolithic lettermark logo 'M' built from solid, heavy-weight blocks of primary blue (#006493), set against a white background. The design prioritizes structural integrity and reliability, targeting C-suite executives who value expert-grade quality. The lighting is completely flat, ensuring the graphic remains an unambiguous, clear-view anchor." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB2XXm323GDuNO71hjMVgi6VUeCI3IkKErvmR_QPcLzVHX8jh7WESOkvvVCJobeeoDRlkAAYN5UJzOBLusY7V34XeAIC0WT89iL_HcRqF06EpbT-ZywtpQD8Wl-sPKm4YQ1HJWA6PcsleL3I_G5d0Y5GuVItqhhuslcqSkjuZd8k_6QaGPjaJp0spN9VcDhE3VFBkEe2yKpZQ21UFiF0m6-9GqjkBmja6_zZBOj7a0v-PH-eJ2W-Blaf2OVK-Zb22IRA6A0aXbuPhj3"/>
+</div>
+<div class="bg-surface-container-lowest border border-surface-variant rounded-xl p-lg flex items-center justify-center aspect-video hover:shadow-[0_4px_6px_-1px_rgba(0,0,0,0.05)] transition-shadow duration-300 hidden lg:flex">
+<img alt="Client Logo 10" class="max-w-full max-h-full opacity-70 hover:opacity-100 transition-opacity" data-alt="A futuristic IT infrastructure logo depicting interlocking hexagonal nodes connected by fine lines in a bright, primary container blue (#009adf). The pristine white background enhances the high-contrast, uncluttered layout. The image strongly communicates systematic organization, technological advancement, and a calm confidence inherent in modern corporate design." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAFqF9nFkboaUJhGMIesRUFQgtYrScCdp6pa35InyCLt5JNXyhpTSRa6BKPFvPHzbhv00V2eGalHvWCThDa5poCrqQHn6DXtY15gUSdmvxgL2y9bkdJ9_IQsurSNlJXB7OkEsrGGvLPEjZKVOvkOQ2884Hwaw5r9VT6LeyajNrhhoqzTxPMFvSlC45Z7xCCKLQSJ4b4X5J9xppHwOuDjbhcMoN9RHt_deFX7ZmrP-xpfbkJrlIWYoM6V8zgOaTpuf5flPe7bUaLUozI"/>
+</div>
+</div>
+</section>
+<!-- Section 2: Training Gallery (Bento Grid) -->
+<section class="bg-surface py-xxl">
+<div class="max-w-[1280px] mx-auto px-gutter">
+<div class="flex flex-col md:flex-row justify-between items-end mb-xl gap-6">
+<div>
+<h2 class="font-h2 text-h2 text-on-background mb-sm">Training Gallery</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-lg">
+                            Visual documentation of our expert-led IT training sessions, hackathons, and corporate upskilling programs.
+                        </p>
+</div>
+<!-- Year Tabs (Static visual representation) -->
+<div class="flex space-x-2 bg-surface-container-low p-1 rounded-lg border border-surface-variant">
+<button class="bg-surface-container-lowest shadow-sm text-primary font-label-md text-label-md px-6 py-2 rounded-md">2024</button>
+<button class="text-on-surface-variant hover:text-primary font-label-md text-label-md px-6 py-2 rounded-md transition-colors">2023</button>
+</div>
+</div>
+<!-- 2024 Bento Grid -->
+<div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-md auto-rows-[280px]">
+<!-- Large Feature Image -->
+<div class="md:col-span-2 md:row-span-2 rounded-xl overflow-hidden relative group border border-surface-variant">
+<img alt="Main Training Session" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="A wide, bright photograph of a modern corporate IT training facility. A senior instructor stands at the front, gesturing towards a glowing smart-board displaying complex cloud architecture diagrams. Dozens of professionals sit at sleek, minimalist white desks equipped with high-end laptops. The room is bathed in natural, cool daylight, highlighting primary blue (#006493) structural accents and ergonomic chairs. The mood is highly focused, professional, and indicative of expert-grade technological education within a clear-view design aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDyfj5WtmpDq8yfw4xhF12ac9y04XdzCdW7p_PEsXLa1c7Yh5u_3G3rcHJLiMs1bh4qdbq6zgibBuxWyhDokBW9oSoW0tA8Zao-n6XFm6o_CC1WYAyXUZJYR2F6mmGLLugMyNRro15zIjwtHDAUe9BUgDdH_rLyAs_PoY2BvaYZ_85SHm-H1pHM5aI0h6vynS7JAwRrOGY9720XNH67PKlaHQDaLvY2bCcz9q6Glaxei4BYCdxYLQVJQC8x6O_2ykhMtsehicgKOyKM"/>
+<div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/80 to-transparent p-lg">
+<span class="inline-block px-3 py-1 bg-primary-container text-on-primary-container font-caption text-caption rounded mb-2">Cloud Infrastructure</span>
+<h3 class="font-h3 text-h3 text-on-primary">Enterprise Architecture Masterclass</h3>
+<p class="font-body-md text-body-md text-surface-container-low mt-1">Jakarta Central Hub • Q1 2024</p>
+</div>
+</div>
+<!-- Medium Image 1 -->
+<div class="rounded-xl overflow-hidden relative group border border-surface-variant">
+<img alt="Developers Coding" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="A close-up over-the-shoulder shot of a skilled software engineer typing intently on a mechanical keyboard. The laptop screen displays lines of code in a dark-mode IDE with vivid syntax highlighting. The surrounding environment is a bright, modern office space with subtle orange (#f3a836) and blue accents out of focus in the background. The lighting is crisp and even, conveying a sense of deep technical work, precision, and modern corporate productivity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCt-VuoSYjXHv7jKk9xEEzdy6_De2FnXcqytcLvGJ-JeeL5thFB527dMJ7GG3RFwp3U_OcwVEr0VrS6MCMdaSe6vqwPYg1K5Ojefcz_pd3_z4HIxJWzQcrquHU8Pc9TlTO9Y_MFzLtrZSFpeORhcidMzSFkLVB3mbUHnb8Iik1AmKcuFoJgZkoc7rprzIzwzPKym9mVm8Ds2ox4WrYeNbsO97gQb39nywBmyY0SK8lk-ViSYPqj4qSlcL4gTQBx4BCw1Xj8b2kQvP1N"/>
+<div class="absolute bottom-0 left-0 right-0 p-md bg-white/90 backdrop-blur-sm border-t border-surface-variant translate-y-full group-hover:translate-y-0 transition-transform">
+<h4 class="font-label-md text-label-md text-primary">Advanced React Deep Dive</h4>
+</div>
+</div>
+<!-- Medium Image 2 -->
+<div class="rounded-xl overflow-hidden relative group border border-surface-variant">
+<img alt="Team Collaboration" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="A candid, medium shot of three IT professionals standing around a high glass table, actively discussing a project wireframe. They are dressed in smart-casual corporate attire. The background features a large whiteboard filled with neat, geometric diagrams. The space is illuminated by soft, bright overhead lighting that emphasizes a clean, clear-view aesthetic. The mood is collaborative, energetic, and intellectually engaging, representing human-centric technological service." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBqP-qX6Y4wH0o2BadxR0qoUf4LAOSzkcw_-_WzS9D_iQ77bUgay_cfP9Zabm1fcBJOCaLaivTu7H4Zl1mS5arl8MTK7ArOqjy4lAsnE_QOFNmkxTxCMYs5T2iKhZSsnzUmCbhCCCnNjGd8LAJ7Rwb6nEJWLY8yPw8PPUpQGv_Oh1T896gqePtucfc6Ql47CT_ODT8fJri3LGi0KnxBHl9qWNbBJW8wIu3hw2DGQWn9MD8ogeZlPR5LoGdo_EWESqgsW_OgESYsb7rr"/>
+<div class="absolute bottom-0 left-0 right-0 p-md bg-white/90 backdrop-blur-sm border-t border-surface-variant translate-y-full group-hover:translate-y-0 transition-transform">
+<h4 class="font-label-md text-label-md text-primary">Agile Sprint Planning</h4>
+</div>
+</div>
+<!-- Wide Image -->
+<div class="md:col-span-2 lg:col-span-2 rounded-xl overflow-hidden relative group border border-surface-variant">
+<img alt="IT Seminar" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="A panoramic shot from the back of a large, state-of-the-art corporate auditorium during an IT leadership seminar. The audience, composed of executives, looks towards a brilliantly lit stage where a panel of experts sits against a backdrop featuring a subtle primary blue (#006493) grid pattern. The hall is impeccably designed with minimalist wood and white surfaces. The overall aesthetic is premium, reliable, and firmly rooted in corporate modernism, showcasing high-level knowledge transfer." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLbiwEcBf5VbaPZapTy2Didi9Zh6pM1RPL-cmJvOungbhIsRcnZZJIuqR711fyD1kx-wVldpc_fvv9ovRfc5smRP5wqszxEB2ORcou36VmvVmoT9QndqSckqDSf_BmK_o0jQ415VoHeGErD5OSuFRoWhgiKmItSiHbSLDWvfAakKl-SbBRb_YUBydCVDtjqgEDKgJZcgQBcdf8V6o7Sr0x5D99jBHkOUZN5NBvndc4cQ02KyZZFL0Uj5VDrE1SJpJ_6q1AVjIQr-Ut"/>
+<div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/70 to-transparent p-md">
+<h3 class="font-h3 text-h3 text-on-primary">Cybersecurity Leadership Summit</h3>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer JSON Component -->
+<footer class="bg-slate-50 full-width py-16 border-t border-surface-variant transition-all duration-300">
+<div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-12">
+<div class="md:col-span-2 flex flex-col gap-4">
+<span class="text-lg font-bold text-slate-900">DigiTalent</span>
+<p class="font-['Inter'] text-sm text-slate-500 max-w-sm">Empowering Digital Talent, Enabling Global Success. Bridging the gap between enterprise infrastructure and expert digital skills.</p>
+<p class="font-['Inter'] text-sm text-slate-500">© 2024 PT. Systech Talenta Digital. All rights reserved.</p>
+</div>
+<div class="flex flex-col gap-3">
+<h4 class="font-label-md text-label-md text-slate-900">Navigation</h4>
+<a class="font-['Inter'] text-sm text-slate-500 hover:text-sky-600 transition-colors" href="index.html">Home</a>
+<a class="font-['Inter'] text-sm text-slate-500 hover:text-sky-600 transition-colors" href="about.html">About Us</a>
+<a class="font-['Inter'] text-sm text-slate-500 hover:text-sky-600 transition-colors" href="services.html">Services</a>
+<a class="font-['Inter'] text-sm text-slate-500 hover:text-sky-600 transition-colors" href="training.html">Training</a>
+</div>
+<div class="flex flex-col gap-3">
+<h4 class="font-label-md text-label-md text-slate-900">Connect</h4>
+<a class="font-['Inter'] text-sm text-slate-500 hover:text-sky-600 transition-colors" href="visimisi.html">Vision &amp; Mission</a>
+<a class="font-['Inter'] text-sm text-slate-500 hover:text-sky-600 transition-colors" href="potofolio.html">Portfolio</a>
+<a class="font-['Inter'] text-sm text-slate-500 hover:text-sky-600 transition-colors" href="contact.html">Contact</a>
+</div>
+</div>
+</footer>
+</body></html>

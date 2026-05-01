@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>About Us - DigiTalent</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "primary-fixed": "#cae6ff",
+                      "surface-tint": "#006493",
+                      "surface-dim": "#dadadc",
+                      "on-secondary-fixed": "#2a1800",
+                      "outline": "#6f7881",
+                      "on-background": "#1a1c1e",
+                      "tertiary-container": "#d47c10",
+                      "background": "#f9f9fc",
+                      "on-tertiary-fixed-variant": "#6b3b00",
+                      "on-surface": "#1a1c1e",
+                      "on-tertiary": "#ffffff",
+                      "tertiary-fixed-dim": "#ffb875",
+                      "inverse-surface": "#2f3133",
+                      "surface-container-lowest": "#ffffff",
+                      "surface-container-low": "#f3f3f6",
+                      "surface-container": "#eeeef0",
+                      "secondary": "#835400",
+                      "primary": "#006493",
+                      "on-primary-fixed": "#001e30",
+                      "secondary-container": "#feb23f",
+                      "error-container": "#ffdad6",
+                      "surface-container-highest": "#e2e2e5",
+                      "tertiary": "#8d4f00",
+                      "surface-bright": "#f9f9fc",
+                      "on-error": "#ffffff",
+                      "on-secondary": "#ffffff",
+                      "surface-variant": "#e2e2e5",
+                      "on-tertiary-container": "#422200",
+                      "primary-fixed-dim": "#8dcdff",
+                      "surface-container-high": "#e8e8ea",
+                      "on-error-container": "#93000a",
+                      "primary-container": "#009adf",
+                      "secondary-fixed": "#ffddb5",
+                      "outline-variant": "#bec8d2",
+                      "on-secondary-fixed-variant": "#643f00",
+                      "on-secondary-container": "#6e4600",
+                      "on-primary": "#ffffff",
+                      "on-surface-variant": "#3f4850",
+                      "surface": "#f9f9fc",
+                      "tertiary-fixed": "#ffdcc0",
+                      "inverse-on-surface": "#f0f0f3",
+                      "on-primary-container": "#002d46",
+                      "secondary-fixed-dim": "#ffb957",
+                      "error": "#ba1a1a",
+                      "on-tertiary-fixed": "#2d1600",
+                      "inverse-primary": "#8dcdff",
+                      "on-primary-fixed-variant": "#004b70"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "xl": "48px",
+                      "lg": "24px",
+                      "xxl": "80px",
+                      "md": "16px",
+                      "gutter": "24px",
+                      "sm": "8px",
+                      "unit": "8px",
+                      "container-max": "1280px",
+                      "xs": "4px"
+              },
+              "fontFamily": {
+                      "body-md": [
+                              "Inter"
+                      ],
+                      "caption": [
+                              "Inter"
+                      ],
+                      "h2": [
+                              "Inter"
+                      ],
+                      "h1": [
+                              "Inter"
+                      ],
+                      "body-lg": [
+                              "Inter"
+                      ],
+                      "h3": [
+                              "Inter"
+                      ],
+                      "label-md": [
+                              "Inter"
+                      ]
+              },
+              "fontSize": {
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "1.5",
+                                      "letterSpacing": "0",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "caption": [
+                              "12px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "letterSpacing": "0",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "h2": [
+                              "36px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "h1": [
+                              "48px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "letterSpacing": "0",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "h3": [
+                              "24px",
+                              {
+                                      "lineHeight": "1.3",
+                                      "letterSpacing": "0",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "label-md": [
+                              "14px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "500"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+<style>
+        .material-symbols-outlined {
+          font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+      </style>
+</head>
+<body class="bg-background text-on-background font-body-md text-body-md antialiased flex flex-col min-h-screen">
+<!-- TopNavBar -->
+<header class="bg-white/95 backdrop-blur-md sticky top-0 z-50 border-b border-surface-variant shadow-sm">
+<div class="flex justify-between items-center max-w-7xl mx-auto px-6 h-20">
+<a class="text-xl font-black tracking-tighter text-sky-600" href="index.html">DigiTalent</a>
+<nav class="hidden md:flex items-center gap-2 font-['Inter'] text-sm font-semibold tracking-tight">
+<a class="text-slate-600 hover:text-sky-600 transition-colors hover:bg-slate-50 px-3 py-2 rounded-md" href="index.html">Home</a>
+<a class="text-sky-600 border-b-2 border-sky-600 px-3 py-2" href="about.html">About Us</a>
+<a class="text-slate-600 hover:text-sky-600 transition-colors hover:bg-slate-50 px-3 py-2 rounded-md" href="services.html">Services</a>
+<a class="text-slate-600 hover:text-sky-600 transition-colors hover:bg-slate-50 px-3 py-2 rounded-md" href="visimisi.html">Vision &amp; Mission</a>
+<a class="text-slate-600 hover:text-sky-600 transition-colors hover:bg-slate-50 px-3 py-2 rounded-md" href="potofolio.html">Portfolio</a>
+<a class="text-slate-600 hover:text-sky-600 transition-colors hover:bg-slate-50 px-3 py-2 rounded-md" href="training.html">Training</a>
+<a class="text-slate-600 hover:text-sky-600 transition-colors hover:bg-slate-50 px-3 py-2 rounded-md" href="contact.html">Contact</a>
+</nav>
+<a class="hidden md:inline-flex items-center justify-center bg-primary-container text-on-primary px-5 py-2.5 rounded-lg font-label-md text-label-md hover:bg-primary hover:text-white transition-colors active:scale-95" href="contact.html">Get Started</a>
+<button aria-label="Open navigation" class="md:hidden text-on-surface p-2" type="button">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-grow">
+<!-- Hero Section -->
+<section class="w-full bg-surface-container-lowest pt-xxl pb-xl border-b border-surface-variant">
+<div class="max-w-[1280px] mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-xl items-center">
+<div class="flex flex-col gap-md">
+<h1 class="font-h1 text-h1 text-surface-tint">Empowering the Digital Workforce</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl">
+                        Bridging the gap between industry demands and technological talent. We specialize in high-impact IT Training and expert IT Outsourcing, forging the path for a competitive digital future.
+                    </p>
+</div>
+<div class="relative w-full aspect-video rounded-xl overflow-hidden shadow-md">
+<img alt="Team collaboration" class="w-full h-full object-cover" data-alt="A diverse group of modern corporate IT professionals collaborating around a glass table in a bright, modern light-filled office. The scene implies technological precision and high-level strategy, utilizing a corporate color palette emphasizing clear whites, subtle blues, and warm secondary orange accents. The lighting is crisp and the mood is one of focused innovation." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdu7NcPEP-lEATZ1wVtydaP325zT52hSYZeQf9apHfRRHINI2YLkRzfpiu9k-Y52EYOt-F41LX7EnI7DMLLmUwZ0F0r4kcoTmY9MqHUFVD2xO_2lVGw4Rvpr8bkurFkPVdY7zwYGEEdsP6P9Bl108iKqgqKzZ8OhfQW7BjQP_4WR98TH_e6SdVdSa2BqSgmWFL_DgUHYzqOzGicrR3b4g2-y6k8sQMlbsIpaufGs-_PODGg4UNDPDyoqURqkR23TbbE98WZk2yr8qL"/>
+</div>
+</div>
+</section>
+<!-- History & Heritage -->
+<section class="w-full py-xxl bg-surface">
+<div class="max-w-[1280px] mx-auto px-6">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-xl">
+<div class="lg:col-span-4 flex flex-col gap-sm">
+<span class="font-label-md text-label-md text-tertiary-container uppercase tracking-wider">Our Heritage</span>
+<h2 class="font-h2 text-h2 text-primary">Rooted in Excellence</h2>
+</div>
+<div class="lg:col-span-8 flex flex-col gap-lg bg-surface-container-lowest p-lg rounded-xl border border-surface-variant shadow-sm hover:shadow-md transition-shadow">
+<p class="font-body-md text-body-md text-on-surface-variant">
+                            Founded as part of the esteemed SGI Asia Group (est. 2013), DigiTalent was born from a clear vision: to resolve the critical disconnect between rapidly evolving industry requirements and the available talent pool.
+                        </p>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                            We leverage our deep roots in corporate infrastructure to deliver expert-grade IT solutions. Our heritage provides us with the stability and insight required to navigate complex technological landscapes, ensuring our partners receive unparalleled service and highly skilled professionals.
+                        </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Core Focus Areas (Bento Grid) -->
+<section class="w-full py-xxl bg-surface-container-lowest">
+<div class="max-w-[1280px] mx-auto px-6 flex flex-col gap-xl">
+<div class="text-center max-w-2xl mx-auto flex flex-col gap-sm">
+<h2 class="font-h2 text-h2 text-surface-tint">Our Expertise</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Precision-engineered services designed for scalability and efficiency.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<!-- IT Training -->
+<div class="bg-surface border border-outline-variant rounded-xl p-lg flex flex-col gap-md hover:border-primary transition-colors">
+<div class="w-12 h-12 rounded-lg bg-primary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-3xl" data-icon="school">school</span>
+</div>
+<h3 class="font-h3 text-h3 text-primary">IT Training</h3>
+<p class="font-body-md text-body-md text-on-surface-variant flex-grow">
+                            Rigorous, industry-aligned curriculum designed to upskill professionals in cutting-edge technologies. We transform potential into elite capability through hands-on, practical learning methodologies.
+                        </p>
+<div class="flex flex-wrap gap-sm mt-md">
+<span class="px-sm py-xs bg-primary-fixed/50 text-surface-tint text-caption font-caption rounded-full">Cloud Architecture</span>
+<span class="px-sm py-xs bg-primary-fixed/50 text-surface-tint text-caption font-caption rounded-full">Cybersecurity</span>
+<span class="px-sm py-xs bg-primary-fixed/50 text-surface-tint text-caption font-caption rounded-full">Full-Stack Dev</span>
+</div>
+</div>
+<!-- IT Outsourcing -->
+<div class="bg-surface border border-outline-variant rounded-xl p-lg flex flex-col gap-md hover:border-primary transition-colors">
+<div class="w-12 h-12 rounded-lg bg-secondary-fixed flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-3xl" data-icon="group_work">group_work</span>
+</div>
+<h3 class="font-h3 text-h3 text-primary">IT Outsourcing</h3>
+<p class="font-body-md text-body-md text-on-surface-variant flex-grow">
+                            Seamless integration of top-tier technological talent into your organization. We provide strategic workforce solutions that enhance operational agility and drive complex project success.
+                        </p>
+<div class="flex flex-wrap gap-sm mt-md">
+<span class="px-sm py-xs bg-secondary-fixed/50 text-secondary text-caption font-caption rounded-full">Staff Augmentation</span>
+<span class="px-sm py-xs bg-secondary-fixed/50 text-secondary text-caption font-caption rounded-full">Managed Teams</span>
+<span class="px-sm py-xs bg-secondary-fixed/50 text-secondary text-caption font-caption rounded-full">Project Delivery</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-slate-50 full-width py-16 border-t border-surface-variant transition-all duration-300">
+<div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-12">
+<div class="md:col-span-2 flex flex-col gap-4">
+<span class="text-lg font-bold text-slate-900">DigiTalent</span>
+<p class="font-['Inter'] text-sm text-slate-500 max-w-sm">Empowering Digital Talent, Enabling Global Success. Bridging the gap between enterprise infrastructure and expert digital skills.</p>
+<p class="font-['Inter'] text-sm text-slate-500">© 2024 PT. Systech Talenta Digital. All rights reserved.</p>
+</div>
+<div class="flex flex-col gap-3">
+<h4 class="font-label-md text-label-md text-slate-900">Navigation</h4>
+<a class="font-['Inter'] text-sm text-slate-500 hover:text-sky-600 transition-colors" href="index.html">Home</a>
+<a class="font-['Inter'] text-sm text-slate-500 hover:text-sky-600 transition-colors" href="about.html">About Us</a>
+<a class="font-['Inter'] text-sm text-slate-500 hover:text-sky-600 transition-colors" href="services.html">Services</a>
+<a class="font-['Inter'] text-sm text-slate-500 hover:text-sky-600 transition-colors" href="training.html">Training</a>
+</div>
+<div class="flex flex-col gap-3">
+<h4 class="font-label-md text-label-md text-slate-900">Connect</h4>
+<a class="font-['Inter'] text-sm text-slate-500 hover:text-sky-600 transition-colors" href="visimisi.html">Vision &amp; Mission</a>
+<a class="font-['Inter'] text-sm text-slate-500 hover:text-sky-600 transition-colors" href="potofolio.html">Portfolio</a>
+<a class="font-['Inter'] text-sm text-slate-500 hover:text-sky-600 transition-colors" href="contact.html">Contact</a>
+</div>
+</div>
+</footer>
+</body></html>

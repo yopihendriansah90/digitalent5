@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Pilihan Training - DigiTalent</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary-fixed": "#cae6ff",
+                        "surface-tint": "#006493",
+                        "surface-dim": "#dadadc",
+                        "on-secondary-fixed": "#2a1800",
+                        "outline": "#6f7881",
+                        "on-background": "#1a1c1e",
+                        "tertiary-container": "#d47c10",
+                        "background": "#f9f9fc",
+                        "on-tertiary-fixed-variant": "#6b3b00",
+                        "on-surface": "#1a1c1e",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-fixed-dim": "#ffb875",
+                        "inverse-surface": "#2f3133",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-low": "#f3f3f6",
+                        "surface-container": "#eeeef0",
+                        "secondary": "#835400",
+                        "primary": "#006493",
+                        "on-primary-fixed": "#001e30",
+                        "secondary-container": "#feb23f",
+                        "error-container": "#ffdad6",
+                        "surface-container-highest": "#e2e2e5",
+                        "tertiary": "#8d4f00",
+                        "surface-bright": "#f9f9fc",
+                        "on-error": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "surface-variant": "#e2e2e5",
+                        "on-tertiary-container": "#422200",
+                        "primary-fixed-dim": "#8dcdff",
+                        "surface-container-high": "#e8e8ea",
+                        "on-error-container": "#93000a",
+                        "primary-container": "#009adf",
+                        "secondary-fixed": "#ffddb5",
+                        "outline-variant": "#bec8d2",
+                        "on-secondary-fixed-variant": "#643f00",
+                        "on-secondary-container": "#6e4600",
+                        "on-primary": "#ffffff",
+                        "on-surface-variant": "#3f4850",
+                        "surface": "#f9f9fc",
+                        "tertiary-fixed": "#ffdcc0",
+                        "inverse-on-surface": "#f0f0f3",
+                        "on-primary-container": "#002d46",
+                        "secondary-fixed-dim": "#ffb957",
+                        "error": "#ba1a1a",
+                        "on-tertiary-fixed": "#2d1600",
+                        "inverse-primary": "#8dcdff",
+                        "on-primary-fixed-variant": "#004b70"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "xl": "48px",
+                        "lg": "24px",
+                        "xxl": "80px",
+                        "md": "16px",
+                        "gutter": "24px",
+                        "sm": "8px",
+                        "unit": "8px",
+                        "container-max": "1280px",
+                        "xs": "4px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Inter"],
+                        "caption": ["Inter"],
+                        "h2": ["Inter"],
+                        "h1": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "h3": ["Inter"],
+                        "label-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", { "lineHeight": "1.5", "letterSpacing": "0", "fontWeight": "400" }],
+                        "caption": ["12px", { "lineHeight": "1.2", "letterSpacing": "0", "fontWeight": "400" }],
+                        "h2": ["36px", { "lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "h1": ["48px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400" }],
+                        "h3": ["24px", { "lineHeight": "1.3", "letterSpacing": "0", "fontWeight": "600" }],
+                        "label-md": ["14px", { "lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "500" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background antialiased selection:bg-primary-container selection:text-on-primary-container">
+<!-- Shared Component: TopNavBar -->
+<header class="bg-white/95 backdrop-blur-md sticky top-0 z-50 border-b border-surface-variant shadow-sm">
+<div class="flex justify-between items-center max-w-7xl mx-auto px-6 h-20">
+<a class="text-xl font-black tracking-tighter text-sky-600" href="index.html">DigiTalent</a>
+<nav class="hidden md:flex items-center gap-2 font-['Inter'] text-sm font-semibold tracking-tight">
+<a class="text-slate-600 hover:text-sky-600 transition-colors hover:bg-slate-50 px-3 py-2 rounded-md" href="index.html">Home</a>
+<a class="text-slate-600 hover:text-sky-600 transition-colors hover:bg-slate-50 px-3 py-2 rounded-md" href="about.html">About Us</a>
+<a class="text-slate-600 hover:text-sky-600 transition-colors hover:bg-slate-50 px-3 py-2 rounded-md" href="services.html">Services</a>
+<a class="text-slate-600 hover:text-sky-600 transition-colors hover:bg-slate-50 px-3 py-2 rounded-md" href="visimisi.html">Vision &amp; Mission</a>
+<a class="text-slate-600 hover:text-sky-600 transition-colors hover:bg-slate-50 px-3 py-2 rounded-md" href="potofolio.html">Portfolio</a>
+<a class="text-sky-600 border-b-2 border-sky-600 px-3 py-2" href="training.html">Training</a>
+<a class="text-slate-600 hover:text-sky-600 transition-colors hover:bg-slate-50 px-3 py-2 rounded-md" href="contact.html">Contact</a>
+</nav>
+<a class="hidden md:inline-flex items-center justify-center bg-primary-container text-on-primary px-5 py-2.5 rounded-lg font-label-md text-label-md hover:bg-primary hover:text-white transition-colors active:scale-95" href="contact.html">Get Started</a>
+<button aria-label="Open navigation" class="md:hidden text-slate-600 p-2" type="button">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</header>
+<!-- Main Canvas -->
+<main class="w-full flex-grow">
+<!-- Hero Section -->
+<section class="bg-surface-container-lowest py-xxl border-b border-outline-variant/30">
+<div class="max-w-container-max mx-auto px-gutter grid grid-cols-1 md:grid-cols-2 gap-xl items-center">
+<div class="space-y-md">
+<span class="inline-block px-3 py-1 bg-primary-fixed/20 text-on-primary-fixed-variant rounded-full font-label-md text-label-md">Professional Development</span>
+<h1 class="font-h1 text-h1 text-on-surface">Accelerate Your IT Capability</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+                        Comprehensive training programs designed for C-suite executives and IT professionals. Elevate your organizational security, compliance, and innovation potential with expert-led curricula.
+                    </p>
+</div>
+<div class="w-full h-64 md:h-80 rounded-xl overflow-hidden shadow-sm relative">
+<img alt="IT Training Environment" class="w-full h-full object-cover" data-alt="A bright, modern corporate training room with large windows letting in ample natural light. Several IT professionals are seated at sleek white desks with open laptops, focusing on a presentation. The aesthetic is clean, structured, and professional, reflecting a high-end corporate learning environment. The lighting is soft and evenly distributed, emphasizing a light-mode, clear-view philosophy with subtle blue and orange accents subtly integrated into the room's decor to represent technology and energy." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAP21zVobOeLsu2C2G-dPLZReccZwOK-MjQuC0iKXtWjInMKaK8y4REnh1fNsM_QEz568nKGElb6xI1CSsxYq_lGb-ZxZnJgh_SGRbhCyfXBJDJsRfMPZjgRwoOH2uhtQkmS4y9JvFg6lB1ouJdm2320oPkiFqXBgCighd48BYsh9kQOMhFTznirxghllHXIliR0D3uOki_upewB05ETdxUI5Q0WDaPztWOhXDqxxQUb4gwya6iR5AnXM8V3cQPdswnzazvdF09Uui-"/>
+</div>
+</div>
+</section>
+<!-- Search and Filter Section -->
+<section class="max-w-container-max mx-auto px-gutter py-lg mt-lg">
+<div class="flex flex-col md:flex-row justify-between items-center gap-md bg-surface-container-lowest p-md rounded-xl border border-outline-variant/50 shadow-sm">
+<!-- Search Input -->
+<div class="relative w-full md:w-96">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline" data-icon="search">search</span>
+<input class="w-full pl-10 pr-4 py-2 border border-outline-variant rounded-lg bg-surface-container-lowest focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary font-body-md text-body-md text-on-surface placeholder:text-outline transition-all duration-200" placeholder="Search programs..." type="text"/>
+</div>
+<!-- Filter Chips -->
+<div class="flex flex-wrap gap-sm">
+<button class="px-4 py-2 rounded-full bg-primary text-on-primary font-label-md text-label-md transition-colors">All Programs</button>
+<button class="px-4 py-2 rounded-full bg-surface-variant text-on-surface-variant hover:bg-surface-dim hover:text-on-surface font-label-md text-label-md transition-colors">Cyber Security</button>
+<button class="px-4 py-2 rounded-full bg-surface-variant text-on-surface-variant hover:bg-surface-dim hover:text-on-surface font-label-md text-label-md transition-colors">GRC</button>
+<button class="px-4 py-2 rounded-full bg-surface-variant text-on-surface-variant hover:bg-surface-dim hover:text-on-surface font-label-md text-label-md transition-colors">Artificial Intelligence</button>
+</div>
+</div>
+</section>
+<!-- Training Catalog Grid -->
+<section class="max-w-container-max mx-auto px-gutter pb-xxl space-y-xl">
+<!-- Category: Cyber Security -->
+<div>
+<div class="flex items-center gap-sm mb-lg">
+<span class="material-symbols-outlined text-primary" data-icon="security" data-weight="fill" style="font-variation-settings: 'FILL' 1;">security</span>
+<h2 class="font-h2 text-h2 text-on-surface">Cyber Security</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-md">
+<!-- Card 1 -->
+<div class="bg-surface-container-lowest p-lg rounded-xl border border-outline-variant/40 shadow-sm hover:shadow-md transition-shadow duration-300 group flex flex-col justify-between h-full">
+<div>
+<div class="w-12 h-12 bg-primary-fixed/30 rounded-lg flex items-center justify-center mb-md">
+<span class="material-symbols-outlined text-primary" data-icon="shield_lock">shield_lock</span>
+</div>
+<h3 class="font-h3 text-h3 text-[#09468a] mb-xs">Advanced Penetration Testing</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-md">Equip your team with state-of-the-art ethical hacking methodologies to identify and mitigate infrastructure vulnerabilities proactively.</p>
+<div class="flex flex-wrap gap-xs mb-lg">
+<span class="px-2 py-1 bg-primary-fixed/20 text-on-surface-variant text-caption font-caption rounded">Technical</span>
+<span class="px-2 py-1 bg-primary-fixed/20 text-on-surface-variant text-caption font-caption rounded">Advanced</span>
+</div>
+</div>
+<a class="inline-flex items-center gap-sm text-primary hover:text-surface-tint font-label-md text-label-md transition-colors w-max pt-md border-t border-outline-variant/20" href="contact.html">
+<span class="material-symbols-outlined" data-icon="download">download</span>
+                            Download Syllabus PDF
+                        </a>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface-container-lowest p-lg rounded-xl border border-outline-variant/40 shadow-sm hover:shadow-md transition-shadow duration-300 group flex flex-col justify-between h-full">
+<div>
+<div class="w-12 h-12 bg-primary-fixed/30 rounded-lg flex items-center justify-center mb-md">
+<span class="material-symbols-outlined text-primary" data-icon="admin_panel_settings">admin_panel_settings</span>
+</div>
+<h3 class="font-h3 text-h3 text-[#09468a] mb-xs">Cloud Security Architecture</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-md">Design and implement robust security frameworks specifically tailored for distributed cloud environments and modern enterprise infrastructure.</p>
+<div class="flex flex-wrap gap-xs mb-lg">
+<span class="px-2 py-1 bg-primary-fixed/20 text-on-surface-variant text-caption font-caption rounded">Architecture</span>
+<span class="px-2 py-1 bg-primary-fixed/20 text-on-surface-variant text-caption font-caption rounded">Intermediate</span>
+</div>
+</div>
+<a class="inline-flex items-center gap-sm text-primary hover:text-surface-tint font-label-md text-label-md transition-colors w-max pt-md border-t border-outline-variant/20" href="contact.html">
+<span class="material-symbols-outlined" data-icon="download">download</span>
+                            Download Syllabus PDF
+                        </a>
+</div>
+</div>
+</div>
+<!-- Category: GRC -->
+<div class="pt-lg border-t border-outline-variant/20">
+<div class="flex items-center gap-sm mb-lg">
+<span class="material-symbols-outlined text-secondary" data-icon="policy" data-weight="fill" style="font-variation-settings: 'FILL' 1;">policy</span>
+<h2 class="font-h2 text-h2 text-on-surface">Governance, Risk &amp; Compliance (GRC)</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-md">
+<!-- Card 3 -->
+<div class="bg-surface-container-lowest p-lg rounded-xl border border-outline-variant/40 shadow-sm hover:shadow-md transition-shadow duration-300 group flex flex-col justify-between h-full">
+<div>
+<div class="w-12 h-12 bg-secondary-fixed/30 rounded-lg flex items-center justify-center mb-md">
+<span class="material-symbols-outlined text-secondary" data-icon="verified_user">verified_user</span>
+</div>
+<h3 class="font-h3 text-h3 text-[#09468a] mb-xs">ISO 27001 Lead Implementer</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-md">Comprehensive training on establishing, implementing, and maintaining an Information Security Management System (ISMS).</p>
+<div class="flex flex-wrap gap-xs mb-lg">
+<span class="px-2 py-1 bg-surface-variant text-on-surface-variant text-caption font-caption rounded">Compliance</span>
+<span class="px-2 py-1 bg-surface-variant text-on-surface-variant text-caption font-caption rounded">Management</span>
+</div>
+</div>
+<a class="inline-flex items-center gap-sm text-secondary hover:text-on-secondary-container font-label-md text-label-md transition-colors w-max pt-md border-t border-outline-variant/20" href="contact.html">
+<span class="material-symbols-outlined" data-icon="download">download</span>
+                            Download Syllabus PDF
+                        </a>
+</div>
+<!-- Card 4 -->
+<div class="bg-surface-container-lowest p-lg rounded-xl border border-outline-variant/40 shadow-sm hover:shadow-md transition-shadow duration-300 group flex flex-col justify-between h-full">
+<div>
+<div class="w-12 h-12 bg-secondary-fixed/30 rounded-lg flex items-center justify-center mb-md">
+<span class="material-symbols-outlined text-secondary" data-icon="account_balance">account_balance</span>
+</div>
+<h3 class="font-h3 text-h3 text-[#09468a] mb-xs">IT Risk Management Strategies</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-md">Learn structured approaches to identifying, evaluating, and mitigating risks associated with enterprise IT assets and processes.</p>
+<div class="flex flex-wrap gap-xs mb-lg">
+<span class="px-2 py-1 bg-surface-variant text-on-surface-variant text-caption font-caption rounded">Strategy</span>
+<span class="px-2 py-1 bg-surface-variant text-on-surface-variant text-caption font-caption rounded">Executive</span>
+</div>
+</div>
+<a class="inline-flex items-center gap-sm text-secondary hover:text-on-secondary-container font-label-md text-label-md transition-colors w-max pt-md border-t border-outline-variant/20" href="contact.html">
+<span class="material-symbols-outlined" data-icon="download">download</span>
+                            Download Syllabus PDF
+                        </a>
+</div>
+</div>
+</div>
+<!-- Category: AI -->
+<div class="pt-lg border-t border-outline-variant/20">
+<div class="flex items-center gap-sm mb-lg">
+<span class="material-symbols-outlined text-tertiary-container" data-icon="smart_toy" data-weight="fill" style="font-variation-settings: 'FILL' 1;">smart_toy</span>
+<h2 class="font-h2 text-h2 text-on-surface">Artificial Intelligence</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-md">
+<!-- Card 5 -->
+<div class="bg-surface-container-lowest p-lg rounded-xl border border-outline-variant/40 shadow-sm hover:shadow-md transition-shadow duration-300 group flex flex-col justify-between h-full">
+<div>
+<div class="w-12 h-12 bg-tertiary-fixed/30 rounded-lg flex items-center justify-center mb-md">
+<span class="material-symbols-outlined text-tertiary-container" data-icon="memory">memory</span>
+</div>
+<h3 class="font-h3 text-h3 text-[#09468a] mb-xs">AI Integration for Business Leaders</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-md">Strategic overview of applying machine learning and generative AI technologies to optimize operational workflows and drive innovation.</p>
+<div class="flex flex-wrap gap-xs mb-lg">
+<span class="px-2 py-1 bg-tertiary-fixed/20 text-on-surface-variant text-caption font-caption rounded">Leadership</span>
+<span class="px-2 py-1 bg-tertiary-fixed/20 text-on-surface-variant text-caption font-caption rounded">Strategy</span>
+</div>
+</div>
+<a class="inline-flex items-center gap-sm text-tertiary-container hover:text-on-tertiary-container font-label-md text-label-md transition-colors w-max pt-md border-t border-outline-variant/20" href="contact.html">
+<span class="material-symbols-outlined" data-icon="download">download</span>
+                            Download Syllabus PDF
+                        </a>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Shared Component: Footer -->
+<footer class="bg-slate-50 full-width py-16 border-t border-surface-variant transition-all duration-300">
+<div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-12">
+<div class="md:col-span-2 flex flex-col gap-4">
+<span class="text-lg font-bold text-slate-900">DigiTalent</span>
+<p class="font-['Inter'] text-sm text-slate-500 max-w-sm">Empowering Digital Talent, Enabling Global Success. Bridging the gap between enterprise infrastructure and expert digital skills.</p>
+<p class="font-['Inter'] text-sm text-slate-500">© 2024 PT. Systech Talenta Digital. All rights reserved.</p>
+</div>
+<div class="flex flex-col gap-3">
+<h4 class="font-label-md text-label-md text-slate-900">Navigation</h4>
+<a class="font-['Inter'] text-sm text-slate-500 hover:text-sky-600 transition-colors" href="index.html">Home</a>
+<a class="font-['Inter'] text-sm text-slate-500 hover:text-sky-600 transition-colors" href="about.html">About Us</a>
+<a class="font-['Inter'] text-sm text-slate-500 hover:text-sky-600 transition-colors" href="services.html">Services</a>
+<a class="font-['Inter'] text-sm text-slate-500 hover:text-sky-600 transition-colors" href="training.html">Training</a>
+</div>
+<div class="flex flex-col gap-3">
+<h4 class="font-label-md text-label-md text-slate-900">Connect</h4>
+<a class="font-['Inter'] text-sm text-slate-500 hover:text-sky-600 transition-colors" href="visimisi.html">Vision &amp; Mission</a>
+<a class="font-['Inter'] text-sm text-slate-500 hover:text-sky-600 transition-colors" href="potofolio.html">Portfolio</a>
+<a class="font-['Inter'] text-sm text-slate-500 hover:text-sky-600 transition-colors" href="contact.html">Contact</a>
+</div>
+</div>
+</footer>
+</body></html>
